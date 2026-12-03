@@ -1,0 +1,4 @@
+# Backups and local files
+*.dump
+*.log
+.DS_Store
